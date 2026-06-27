@@ -1,0 +1,14 @@
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: 📋
+      - generic [ref=e8]:
+        - heading "TodoWatch" [level=1] [ref=e9]
+        - paragraph [ref=e10]: 유튜브 영상을 AI로 요약
+    - button "⚙️ API 키" [ref=e11] [cursor=pointer]
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]: YouTube URL
+      - textbox "https://www.youtube.com/watch?v=..." [active] [ref=e15]
+    - button "✨ AI 요약하기" [disabled] [ref=e16]
+  - paragraph [ref=e17]: 자막이 있는 영상만 요약 가능합니다

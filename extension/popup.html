@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>TodoWatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <header>
+      <div class="logo">
+        <span class="logo-icon">📋</span>
+        <span class="logo-text">TodoWatch</span>
+      </div>
+      <button id="btn-settings" title="API 키 설정">⚙️</button>
+    </header>
+
+    <!-- API 키 설정 패널 -->
+    <div id="settings-panel" class="hidden">
+      <label>Claude API Key</label>
+      <input type="password" id="api-key-input" placeholder="sk-ant-api03-...">
+      <button id="btn-save-key">저장</button>
+    </div>
+
+    <!-- 유튜브 아님 -->
+    <div id="not-youtube" class="hidden">
+      <div class="empty-state">
+        <div class="empty-icon">📺</div>
+        <p>유튜브 영상 페이지에서<br>사용하세요.</p>
+      </div>
+    </div>
+
+    <!-- 메인 -->
+    <div id="main-panel" class="hidden">
+      <div id="video-info">
+        <p id="video-title"></p>
+        <p id="video-author"></p>
+      </div>
+      <button id="btn-summarize">✨ AI 요약하기</button>
+    </div>
+
+    <!-- 로딩 -->
+    <div id="loading" class="hidden">
+      <div class="spinner"></div>
+      <p id="loading-msg">준비 중...</p>
+    </div>
+
+    <!-- 결과 -->
+    <div id="result-panel" class="hidden">
+      <div id="result-text"></div>
+      <div class="result-actions">
+        <button id="btn-copy">📋 마크다운 복사</button>
+        <button id="btn-reset" class="btn-secondary">↩ 다시</button>
+      </div>
+    </div>
+
+    <!-- 오류 -->
+    <div id="error-panel" class="hidden">
+      <div class="error-box">
+        <p class="error-icon">⚠️</p>
+        <p id="error-msg"></p>
+        <button id="btn-retry">다시 시도</button>
+      </div>
+    </div>
+
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
